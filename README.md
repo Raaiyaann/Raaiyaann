@@ -1,51 +1,63 @@
 <div align="center">
-  
-# HI, I AM MOHAMMAD RAIYAN!
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=600&duration=1500&color=F97316&center=true&vCenter=true&width=600&lines=BackEnd+Developer+🚀;Data+Science+Enthusiast+📊;Always+Learning+🧠" alt="Typing SVG" />
+<img width="100%" alt="Mohammad Raiyan · Backend Development and Applied AI" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:115E59,100:0D9488&amp;height=208&amp;section=header&amp;text=Mohammad%20Raiyan&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=BACKEND%20DEVELOPMENT%20%20%2F%20%20APPLIED%20AI&amp;descSize=16&amp;descAlignY=56" />
 
+**Informatics Engineering at Tadulako University** · Palu, Indonesia
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="800">
-
-### 🎓 Informatics Engineering Student | Tadulako University
-<h3>🧠 I'm 20 years old and passionate about Web Development & Data Science</h3>
-<img src="https://komarev.com/ghpvc/?username=Raaiyaann&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+<a href="https://www.linkedin.com/in/raaiyaann/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155E75?style=for-the-badge" /></a>
+<a href="mailto:moh.raiyan99@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+<a href="https://github.com/Raaiyaann?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 
 </div>
 
+I build REST APIs and interfaces for exploring data and checking AI answers against their sources. At Tadulako University, I study how translation models handle a language spoken here in Palu.
 
-## 🛠️ Tech Stack & Skills
+> [!NOTE]
+> **Current research · Indonesian ↔ Kaili (Ledo dialect)**
+>
+> How well do NLLB-200 and IndoBART-v2 preserve meaning in each direction? I'm exploring how automatic scores and human judgments can help answer that question.
+
+## ✦ Project highlights
+
+**[Smart Travel ↗](https://github.com/Raaiyaann/ai-admin-smart-travel)** &nbsp; `React` `TypeScript` `RAG`
+
+I worked on the frontend that lets the team upload documents, manage a knowledge base, and open the sources behind each AI response.
+
+**[Beijing Air Quality ↗](https://github.com/Raaiyaann/air-quality)** &nbsp; `Python` `Jupyter` `Streamlit`
+
+I turned **4 years of PM2.5 readings from 12 stations** into an interactive dashboard covering March 2013 through February 2017.
+
+**[Bookshelf API ↗](https://github.com/Raaiyaann/bookshelf-backend)** &nbsp; `Node.js` `JavaScript`
+
+I released [v1.0](https://github.com/Raaiyaann/bookshelf-backend/releases) of a reading tracker API. It rejects impossible page counts and marks a book as finished when the reader reaches the last page.
+
+## ✦ Tech stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Laravel-EF3E36?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://skillicons.dev/icons?i=js,ts,php,py,nodejs,express,laravel,react,nextjs,tailwind,html,css,git,github,postman,sklearn&amp;perline=8&amp;theme=dark" alt="JavaScript, TypeScript, PHP, Python, Node.js, Express, Laravel, React, Next.js, Tailwind CSS, HTML, CSS, Git, GitHub, Postman and scikit-learn" width="440" />
 </p>
 
----
+| Area | Tools I use |
+| :--- | :--- |
+| **Backend** | Node.js · Express.js · Hapi · Laravel |
+| **Frontend** | React · Next.js · Tailwind CSS · Blade · HTML · CSS |
+| **Data & AI** | pandas · scikit-learn · Jupyter · Google Colab · Streamlit |
+| **Development** | Git · GitHub · Postman |
 
-## 📈 GitHub Stats
+## ✦ Language journey
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Raaiyaann&show_icons=true&theme=tokyonight&cache_seconds=1800" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raaiyaann&layout=compact&theme=tokyonight&cache_seconds=1800" width="45%" />
-</p>
+| Language | Projects and progress |
+| :--- | :--- |
+| **JavaScript** | [DOM interactions](https://github.com/Raaiyaann/HappyKeliling) → [REST APIs with Hapi](https://github.com/Raaiyaann/noteApp-RESTful-API) → [React contact app](https://github.com/Raaiyaann/contact-App) |
+| **PHP** | Built [student and course management](https://github.com/Raaiyaann/Sistem-Informasi-Akademik) with Laravel and Blade. |
+| **Python** | Explored [RAG parameters](https://github.com/Raaiyaann/RAG-NLP) and turned a notebook into a [Streamlit dashboard](https://github.com/Raaiyaann/air-quality). |
+| **TypeScript** | Built a [tomato leaf classification interface](https://github.com/Raaiyaann/tomatoClassification_Frontend) and worked on [AI chat with source references](https://github.com/Raaiyaann/ai-admin-smart-travel). |
+| **Go** | **Learning** · Setting up the backend for a [Kanban app](https://github.com/Raaiyaann/project-management-app). |
 
-## 🤝 Let's Connect!
-<p align="center">
-  <a href="mailto:moh.raiyan99@gmail.com"><img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/raaiyaann/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
+<div align="center">
 
----
+**[Explore all repositories →](https://github.com/Raaiyaann?tab=repositories)**
 
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:115E59,100:0D9488&amp;height=82&amp;section=footer" />
 
-
+</div>
